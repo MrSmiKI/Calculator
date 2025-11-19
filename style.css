@@ -1,0 +1,57 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+}
+
+.calculator {
+    background-color: #333;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+}
+
+#display {
+    width: 100%;
+    height: 60px;
+    margin-bottom: 15px;
+    font-size: 2.5em;
+    text-align: right;
+    padding: 0 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #eee;
+    box-sizing: border-box; /* Важно для корректной ширины */
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 колонки одинаковой ширины */
+    gap: 10px;
+}
+
+button {
+    padding: 20px;
+    font-size: 1.5em;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: #555;
+    color: white;
+    transition: background-color 0.1s;
+}
+
+button:hover {
+    background-color: #777;
+}
+
+/* Стили для специальных кнопок */
+.clear { background-color: #d9534f; } /* Красный */
+.equals {
+    background-color: #5cb85c; /* Зеленый */
+    grid-column: span 2; /* Растянуть на две колонки */
+}
+.zero { grid-column: span 2; } /* Растянуть кнопку '0' на две колонки */
